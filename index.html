@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="player">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <i class="fas fa-chevron-down"></i>
+
+            <h2>Now Playing</h2>
+
+            <i class="fas fa-ellipsis-vertical"></i>
+
+        </div>
+
+        <!-- Cover -->
+
+        <div class="cover-box">
+
+            <img
+                id="cover"
+                src="images/cover.jpg"
+                alt="Album Cover">
+
+        </div>
+
+        <!-- Audio Visualizer -->
+
+        <div class="visualizer">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+        <!-- Song Details -->
+
+        <div class="song-info">
+
+            <div class="song-text">
+
+                <h1 id="title">
+
+                    Toh Phir Aao
+
+                </h1>
+
+                <p id="artist">
+
+                    Mustafa Zahid
+
+                </p>
+
+            </div>
+
+            <div class="icons">
+
+                <div>
+
+                    <!-- Changed Here -->
+                    <i class="far fa-heart heart"></i>
+
+                    <small>Like</small>
+
+                </div>
+
+                <div>
+
+                    <a
+                        id="download"
+                        href="songs/song1.mp3"
+                        download>
+
+                        <i class="fas fa-download"></i>
+
+                    </a>
+
+                    <small>Download</small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Audio -->
+
+        <audio id="audio"></audio>
+
+        <!-- Progress -->
+
+        <input
+            type="range"
+            id="progress"
+            min="0"
+            max="100"
+            value="0">
+
+        <div class="time">
+
+            <span id="currentTime">
+
+                0:00
+
+            </span>
+
+            <span id="duration">
+
+                0:00
+
+            </span>
+
+        </div>
+
+        <!-- Controls -->
+
+        <div class="controls">
+
+            <button id="shuffle">
+
+                <i class="fas fa-shuffle"></i>
+
+            </button>
+
+            <button id="prev">
+
+                <i class="fas fa-backward"></i>
+
+            </button>
+
+            <button
+                id="play"
+                class="play-btn">
+
+                <i class="fas fa-play"></i>
+
+            </button>
+
+            <button id="next">
+
+                <i class="fas fa-forward"></i>
+
+            </button>
+
+            <button id="repeat">
+
+                <i class="fas fa-repeat"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Volume -->
+
+        <h3 class="volume-title">
+
+            Volume
+
+        </h3>
+
+        <div class="volume">
+
+            <i class="fas fa-volume-low"></i>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="1">
+
+            <i class="fas fa-volume-high"></i>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+
+        <div class="bottom-nav">
+
+            <div>
+
+                <i class="fas fa-music"></i>
+
+                <span>Music</span>
+
+            </div>
+
+            <div>
+
+                <i class="fas fa-sliders"></i>
+
+                <span>Effects</span>
+
+            </div>
+
+            <div>
+
+                <i class="fas fa-share-nodes"></i>
+
+                <span>Share</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

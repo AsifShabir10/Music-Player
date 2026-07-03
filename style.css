@@ -1,0 +1,556 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Reset
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   Body
+========================== */
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(180deg,#0b0f17,#151b2d,#090d14);
+    color:white;
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+   Player
+========================== */
+
+.player{
+
+    width:420px;
+    background:rgba(22,28,42,.95);
+    border-radius:35px;
+    padding:25px;
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+    0 20px 70px rgba(0,0,0,.55),
+    inset 0 0 20px rgba(255,255,255,.03);
+
+    animation:fadeUp .7s ease;
+
+}
+
+/* ==========================
+   Header
+========================== */
+
+.header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+
+}
+
+.header h2{
+
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:1px;
+
+}
+
+.header i{
+
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.header i:hover{
+
+    color:#4ea8ff;
+    transform:scale(1.2);
+
+}
+
+/* ==========================
+   Cover Box
+========================== */
+
+.cover-box{
+
+    width:100%;
+    height:360px;
+    border-radius:28px;
+    overflow:hidden;
+    position:relative;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.45),
+    0 0 30px rgba(78,168,255,.15);
+
+}
+
+/* ==========================
+   Cover Image
+========================== */
+
+#cover{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+#cover:hover{
+
+    transform:scale(1.04);
+
+}
+
+/* ==========================
+   Visualizer
+========================== */
+
+.visualizer{
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    gap:6px;
+    height:70px;
+    margin:20px 0;
+
+}
+
+.visualizer span{
+
+    width:6px;
+    height:18px;
+    background:#4ea8ff;
+    border-radius:20px;
+    animation:equalizer .8s infinite;
+    animation-play-state:paused;
+
+}
+
+.visualizer span:nth-child(1){animation-delay:.1s;}
+.visualizer span:nth-child(2){animation-delay:.2s;}
+.visualizer span:nth-child(3){animation-delay:.3s;}
+.visualizer span:nth-child(4){animation-delay:.4s;}
+.visualizer span:nth-child(5){animation-delay:.5s;}
+.visualizer span:nth-child(6){animation-delay:.6s;}
+.visualizer span:nth-child(7){animation-delay:.7s;}
+.visualizer span:nth-child(8){animation-delay:.8s;}
+
+@keyframes equalizer{
+
+0%{height:15px;}
+50%{height:55px;}
+100%{height:20px;}
+
+}
+
+/* ==========================
+   Song Info
+========================== */
+
+.song-info{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+
+}
+
+.song-text h1{
+
+    font-size:32px;
+    font-weight:700;
+
+}
+
+.song-text p{
+
+    margin-top:6px;
+    color:#b9c0d0;
+    font-size:18px;
+
+}
+
+/* ==========================
+   Like & Download
+========================== */
+
+.icons{
+
+    display:flex;
+    gap:25px;
+
+}
+
+.icons div{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.icons i{
+
+    font-size:26px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.icons i:hover{
+
+    transform:scale(1.2);
+
+}
+
+/* FIXED HEART */
+
+.heart{
+
+    color:white;
+    transition:.3s ease;
+
+}
+
+.icons a{
+
+    color:white;
+    text-decoration:none;
+
+}
+
+.icons small{
+
+    margin-top:6px;
+    color:#c9c9c9;
+    font-size:11px;
+
+}
+
+/* ==========================
+   Progress
+========================== */
+
+#progress{
+
+    width:100%;
+    height:6px;
+    margin:30px 0 10px;
+    cursor:pointer;
+    appearance:none;
+    background:#2d364b;
+    border-radius:20px;
+    overflow:hidden;
+
+}
+
+#progress::-webkit-slider-thumb{
+
+    appearance:none;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#4ea8ff;
+    box-shadow:0 0 12px #4ea8ff;
+    cursor:pointer;
+
+}
+
+/* ==========================
+   Time
+========================== */
+
+.time{
+
+    display:flex;
+    justify-content:space-between;
+    color:#aab2c8;
+    font-size:14px;
+    margin-bottom:25px;
+
+}
+/* ==========================
+   Controls
+========================== */
+
+.controls{
+
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    margin:25px 0;
+
+}
+
+.controls button{
+
+    border:none;
+    background:none;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.controls button i{
+
+    font-size:28px;
+
+}
+
+.controls button:hover{
+
+    transform:scale(1.2);
+    color:#4ea8ff;
+
+}
+
+/* ==========================
+   Play Button
+========================== */
+
+.play-btn{
+
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#4ea8ff !important;
+    color:white !important;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:
+    0 0 25px rgba(78,168,255,.7),
+    0 0 50px rgba(78,168,255,.3);
+
+}
+
+.play-btn i{
+
+    font-size:34px !important;
+
+}
+
+/* ==========================
+   Volume Title
+========================== */
+
+.volume-title{
+
+    margin-top:15px;
+    margin-bottom:12px;
+    color:#d7dcea;
+    font-size:16px;
+    font-weight:500;
+
+}
+
+/* ==========================
+   Volume
+========================== */
+
+.volume{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.volume i{
+
+    color:#4ea8ff;
+    font-size:18px;
+
+}
+
+/* FIXED VOLUME BAR */
+
+#volume{
+
+    width:100%;
+    appearance:none;
+    height:6px;
+    border-radius:20px;
+    cursor:pointer;
+
+    background:linear-gradient(
+        to right,
+        #4ea8ff 100%,
+        #2d364b 100%
+    );
+
+}
+
+#volume::-webkit-slider-thumb{
+
+    appearance:none;
+    width:15px;
+    height:15px;
+    border-radius:50%;
+    background:#4ea8ff;
+    box-shadow:0 0 10px #4ea8ff;
+    cursor:pointer;
+
+}
+
+/* ==========================
+   Bottom Navigation
+========================== */
+
+.bottom-nav{
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    margin-top:35px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.bottom-nav div{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.bottom-nav div:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.bottom-nav i{
+
+    font-size:24px;
+    color:#bfc7da;
+
+}
+
+.bottom-nav span{
+
+    font-size:12px;
+    color:#bfc7da;
+
+}
+
+.bottom-nav div:hover i,
+.bottom-nav div:hover span{
+
+    color:#4ea8ff;
+
+}
+
+/* ==========================
+   Animation
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:480px){
+
+.player{
+
+    width:95%;
+    padding:18px;
+
+}
+
+.cover-box{
+
+    height:300px;
+
+}
+
+.song-text h1{
+
+    font-size:25px;
+
+}
+
+.song-text p{
+
+    font-size:15px;
+
+}
+
+.play-btn{
+
+    width:65px;
+    height:65px;
+
+}
+
+.play-btn i{
+
+    font-size:28px !important;
+
+}
+
+.controls button i{
+
+    font-size:22px;
+
+}
+
+.header h2{
+
+    font-size:20px;
+
+}
+
+}
